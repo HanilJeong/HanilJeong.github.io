@@ -16,14 +16,19 @@
     <link rel="icon" href="/icons/palm.svg" />
     <meta name="theme-color" content="#f3f1ec" />
     <link rel="preload" href="/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin />
+    <!-- The pictures come from the media bucket: the connections to it are
+         opened at once (one for the page's pictures and films, one for the
+         pictures a shader draws, which are asked for apart). -->
+    <link rel="preconnect" href="https://media.hanil.garden" />
+    <link rel="preconnect" href="https://media.hanil.garden" crossorigin />
     <!-- The fade from one page of the section to the next (studio.css). -->
     <style>@view-transition{navigation:auto}@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}</style>
-    <script type="module" crossorigin src="/assets/business-7DHuV18h.js"></script>
+    <script type="module" crossorigin src="/assets/business-CemOwpWP.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/config-xfOia2pf.js">
-    <link rel="modulepreload" crossorigin href="/assets/kit-ChCfRk6h.js">
-    <link rel="modulepreload" crossorigin href="/assets/gl-DN96-QZE.js">
-    <link rel="modulepreload" crossorigin href="/assets/thermal-B8u-qKqM.js">
-    <link rel="stylesheet" crossorigin href="/assets/kit-BEaAmtRw.css">
+    <link rel="modulepreload" crossorigin href="/assets/kit-ClAYkVVk.js">
+    <link rel="modulepreload" crossorigin href="/assets/gl-BjiWs92e.js">
+    <link rel="modulepreload" crossorigin href="/assets/thermal-D2c9YmCj.js">
+    <link rel="stylesheet" crossorigin href="/assets/kit-CpnFfN8r.css">
   </head>
   <body>
     <!-- On a large screen the whole page fits in one screen: studio.css lays
@@ -33,9 +38,10 @@
         <span>Charles Hanil Roberge · Business</span>
         <a href="mailto:hanil@vtms.ch">hanil@vtms.ch</a>
       </header>
-      <h1 class="studio-title">Hi, I'm Hanil</h1>
+      <h1 class="studio-title">What are you working on next?</h1>
       <div class="studio-text">
-        <p>I'm a visual communication designer and photographer in Zurich. I make content for small businesses, from short videos for Reels, TikTok and Shorts to ad spots, product photos and campaign visuals. I also build simple websites that take bookings or sell your products.</p>
+        <p>Maybe you need a short video for a launch, a few images for an ad or a simple website that takes bookings or sells your products. We can start with that.</p>
+        <p>I'm Hanil, a visual communication designer and photographer in Zurich. I make content for small businesses, from short videos for Reels, TikTok and Shorts to ad spots, product photos and campaign visuals.</p>
         <p>I decide how each project should look and use AI as one of my tools to make images and video. That helps keep costs down while the quality stays high. When it makes sense, we can add a half-day shoot to capture your products, space or team.</p>
         <p>My larger projects live at <a href="/">hanil.garden</a>. This page is for smaller projects with a quicker turnaround.</p>
         <p class="studio-samples"><b>Sample projects</b> · NEVALP, LINEPODS and Ida Bakes are fictional brands. I created all of them from scratch using AI tools, including the names, products, visual identities, photos, videos and websites. This could be your product.</p>
@@ -43,7 +49,7 @@
       <!-- One card per brand, from src/aistudio/brands.js. -->
       <div class="cards" data-brands></div>
       <div class="studio-ask">
-        <p>What are you working on next?</p>
+        <p>Tell me what you have in mind.</p>
         <a class="button" href="mailto:hanil@vtms.ch">Email me</a>
       </div>
       <section class="offer">
