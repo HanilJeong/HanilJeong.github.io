@@ -1,4 +1,4 @@
-import{a as e,s as t}from"./kit-ClAYkVVk.js";import{n,t as r}from"./gl-BjiWs92e.js";var i=`
+import{c as e,o as t}from"./kit-BGY6Yy0G.js";import{n,t as r}from"./gl-DXx6Fm9r.js";var i=`
 precision mediump float;
 uniform sampler2D uPicture;
 uniform vec2 uCover;   // the picture's part that fills the canvas (cover)
@@ -33,4 +33,4 @@ void main() {
   // The sensor's lines and its noise.
   h += sin(vUv.y * 900.0) * 0.006 + (fract(sin(dot(vUv * 311.7 + uTime, vec2(12.9898, 78.233))) * 43758.5453) - 0.5) * 0.02;
   gl_FragColor = vec4(ring(h * 0.62 + uPhase), 1.0);
-}`;function a(a,o,s,c){let l=n(a,i,c);if(!l)return a.append(e(o,{alt:s,eager:!0})),Object.assign(()=>{},{shown:Promise.resolve()});l.canvas.setAttribute(`role`,`img`),l.canvas.setAttribute(`aria-label`,s);let u=l.texture(0,o,{first:!0});l.sampler(`uPicture`,0);let d=t(),f=!d,p=0,m=0;return l.run((e,t,n)=>{f&&m&&(p+=(e-m)/16e3),m=f?e:0;let[i,a]=r(t,n,1.5);return l.set(`uCover`,i,a),l.set(`uSoft`,i*5/t*Math.min(devicePixelRatio,2),a*5/n*Math.min(devicePixelRatio,2)),l.set(`uPhase`,p),l.set(`uTime`,f?e/1e3%10:0),f},30),Object.assign(e=>{f=e&&!d,l.wake()},{shown:u})}export{a as t};
+}`;function a(a,o,s,c){let l=n(a,i,c);if(!l)return a.append(t(o,{alt:s,eager:!0})),Object.assign(()=>{},{shown:Promise.resolve()});l.canvas.setAttribute(`role`,`img`),l.canvas.setAttribute(`aria-label`,s);let u=l.texture(0,o,{first:!0});l.sampler(`uPicture`,0);let d=e(),f=!d,p=0,m=0;return l.run((e,t,n)=>{f&&m&&(p+=(e-m)/16e3),m=f?e:0;let[i,a]=r(t,n,1.5);return l.set(`uCover`,i,a),l.set(`uSoft`,i*5/t*Math.min(devicePixelRatio,2),a*5/n*Math.min(devicePixelRatio,2)),l.set(`uPhase`,p),l.set(`uTime`,f?e/1e3%10:0),f},30),Object.assign(e=>{f=e&&!d,l.wake()},{shown:u})}export{a as t};

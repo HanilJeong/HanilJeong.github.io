@@ -1,4 +1,4 @@
-import{u as e}from"./kit-ClAYkVVk.js";var t=`
+import{d as e}from"./kit-BGY6Yy0G.js";var t=`
 attribute vec2 aPos;
 varying vec2 vUv;
 void main() {
