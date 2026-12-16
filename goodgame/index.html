@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <!-- A page for one job application (README, "Unity capture test"): linked
+         from nowhere on the site, out of search engines, behind a password.
+         Only this site and the media bucket may be loaded from. -->
+    <meta name="robots" content="noindex, nofollow" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https://media.hanil.garden; media-src 'self' https://media.hanil.garden; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>Unity capture test – Charles Hanil Roberge</title>
+    <link rel="icon" href="/icons/palm.svg" />
+    <meta name="theme-color" content="#f3f1ec" />
+    <link rel="preload" href="/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preconnect" href="https://media.hanil.garden" />
+    <script type="module" crossorigin src="/assets/goodgame-Ea1P2hKx.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/config-xfOia2pf.js">
+    <link rel="stylesheet" crossorigin href="/assets/goodgame-2IjrloHO.css">
+  </head>
+  <body>
+    <main class="test">
+      <header class="test-head">
+        <span>Charles Hanil Roberge</span>
+        <a href="mailto:hanil@vtms.ch">hanil@vtms.ch</a>
+      </header>
+      <h1 class="test-title">Unity capture test</h1>
+      <!-- Asked first; page.js draws the rest once the password is right. -->
+      <form class="test-lock">
+        <label for="password">Password</label>
+        <div>
+          <input id="password" type="password" autocomplete="off" autofocus required />
+          <button class="button">Open</button>
+        </div>
+        <p class="test-wrong" role="alert" hidden>That isn't the password.</p>
+      </form>
+    </main>
+  </body>
+</html>
