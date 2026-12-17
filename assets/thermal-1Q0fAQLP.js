@@ -1,4 +1,4 @@
-import{c as e,o as t}from"./kit-BGY6Yy0G.js";import{n,t as r}from"./gl-DXx6Fm9r.js";var i=`
+import{c as e,o as t}from"./kit-CFA3hFgc.js";import{n,t as r}from"./gl-CD73olX7.js";var i=`
 precision mediump float;
 uniform sampler2D uPicture;
 uniform vec2 uCover;   // the picture's part that fills the canvas (cover)
